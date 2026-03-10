@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mazyn | Media Kit</title>
+    <meta name="description" content="Media Kit for Mazyn, an emerging music artist and songwriter known for blending rap with emotional storytelling.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        arabic: ['"Noto Kufi Arabic"', 'sans-serif'],
+                    },
+                    colors: {
+                        neutral: {
+                            850: '#1f1f1f',
+                            900: '#171717',
+                            950: '#0a0a0a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-neutral-950 text-neutral-200 font-sans antialiased selection:bg-neutral-800 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-neutral-950/80 backdrop-blur-md border-b border-neutral-800/50">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-2xl font-bold tracking-tighter text-white">MAZYN <span class="font-arabic font-normal text-lg ml-2 text-neutral-400">مازن</span></a>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-neutral-400">
+                <a href="#about" class="hover:text-white transition-colors duration-300">About</a>
+                <a href="#music" class="hover:text-white transition-colors duration-300">Music</a>
+                <a href="#vision" class="hover:text-white transition-colors duration-300">Vision</a>
+                <a href="#contact" class="hover:text-white transition-colors duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-neutral-800/20 via-neutral-950 to-neutral-950 -z-10"></div>
+        <div class="max-w-4xl mx-auto px-6 text-center z-10 fade-in-up">
+            <div class="w-40 h-40 md:w-56 md:h-56 mx-auto mb-10 rounded-full border border-neutral-800 shadow-2xl overflow-hidden bg-neutral-900 flex items-center justify-center">
+                <!-- Image placeholder as per instructions to leave empty if no image provided -->
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tighter text-white mb-4">Mazyn</h1>
+            <p class="text-xl md:text-2xl text-neutral-400 font-light tracking-wide mb-10">Rapper <span class="mx-2">•</span> Songwriter <span class="mx-2">•</span> Emerging Music Artist</p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-white text-neutral-950 font-medium rounded-full hover:bg-neutral-200 transition-all duration-300 shadow-[0_0_30px_rgba(255,255,255,0.1)]">Collaborate</a>
+                <a href="#music" class="w-full sm:w-auto px-8 py-4 bg-neutral-900 text-white font-medium rounded-full hover:bg-neutral-800 transition-all duration-300 border border-neutral-800">Listen</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 md:py-32 bg-neutral-900/30">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-start">
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-8 flex items-center gap-3"><i data-lucide="user" class="w-6 h-6 text-neutral-500"></i> The Artist</h2>
+                    <p class="text-lg text-neutral-400 leading-relaxed mb-6">
+                        Mazyn is an emerging music artist and songwriter known for blending rap with emotional storytelling. He started his journey writing rap lyrics over instrumentals found on YouTube before expanding his focus into full songwriting and music production.
+                    </p>
+                    <p class="text-lg text-neutral-400 leading-relaxed">
+                        His work centers on personal expression, honest storytelling, and connecting emotionally with listeners. Known for being close to his audience and open about his life experiences, drawing deep motivation from strong family support.
+                    </p>
+                </div>
+                <div class="space-y-8">
+                    <div class="p-6 rounded-2xl bg-neutral-900/50 border border-neutral-800/50">
+                        <h3 class="text-sm uppercase tracking-widest text-neutral-500 font-semibold mb-4">Musical Style</h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 rounded-full bg-neutral-800/50 text-sm text-neutral-300">Rap</span>
+                            <span class="px-4 py-2 rounded-full bg-neutral-800/50 text-sm text-neutral-300">Songwriting</span>
+                            <span class="px-4 py-2 rounded-full bg-neutral-800/50 text-sm text-neutral-300">Emotional Storytelling</span>
+                            <span class="px-4 py-2 rounded-full bg-neutral-800/50 text-sm text-neutral-300">Personal Narrative</span>
+                        </div>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-neutral-900/50 border border-neutral-800/50">
+                        <h3 class="text-sm uppercase tracking-widest text-neutral-500 font-semibold mb-4">Influences</h3>
+                        <p class="text-neutral-400">Frank Ocean has been cited as a major influence on Mazyn's musical direction and artistic identity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music & Career Section -->
+    <section id="music" class="py-24 md:py-32">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-white mb-16 text-center">Releases & Network</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Releases -->
+                <div class="col-span-1 p-8 rounded-3xl bg-gradient-to-br from-neutral-900 to-neutral-950 border border-neutral-800">
+                    <div class="w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center mb-6">
+                        <i data-lucide="disc" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-6">Music Releases</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-neutral-400">
+                            <i data-lucide="music" class="w-4 h-4 text-neutral-600"></i> Tewsal Bel Salama
+                        </li>
+                        <li class="flex items-center gap-3 text-neutral-400">
+                            <i data-lucide="music" class="w-4 h-4 text-neutral-600"></i> Hoboot Eterari
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Scene -->
+                <div class="col-span-1 p-8 rounded-3xl bg-gradient-to-br from-neutral-900 to-neutral-950 border border-neutral-800">
+                    <div class="w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center mb-6">
+                        <i data-lucide="users" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-6">Scene Target Collabs</h3>
+                    <p class="text-sm text-neutral-500 mb-4">Egyptian rap scene artists:</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-neutral-400">
+                            <i data-lucide="mic" class="w-4 h-4 text-neutral-600"></i> Marwan Pablo
+                        </li>
+                        <li class="flex items-center gap-3 text-neutral-400">
+                            <i data-lucide="mic" class="w-4 h-4 text-neutral-600"></i> Big Moe
+                        </li>
+                        <li class="flex items-center gap-3 text-neutral-400">
+                            <i data-lucide="mic" class="w-4 h-4 text-neutral-600"></i> Arsenik
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Platforms -->
+                <div class="col-span-1 p-8 rounded-3xl bg-gradient-to-br from-neutral-900 to-neutral-950 border border-neutral-800">
+                    <div class="w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center mb-6">
+                        <i data-lucide="radio" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-6">Platforms</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-neutral-400">
+                            <i data-lucide="headphones" class="w-4 h-4 text-neutral-600"></i> Apple Music
+                        </li>
+                        <li class="flex items-center gap-3 text-neutral-400">
+                            <i data-lucide="headphones" class="w-4 h-4 text-neutral-600"></i> Deezer
+                        </li>
+                        <li class="flex items-center gap-3 text-neutral-400">
+                            <i data-lucide="globe" class="w-4 h-4 text-neutral-600"></i> All Digital Streaming
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Audience Section -->
+    <section id="vision" class="py-24 md:py-32 bg-neutral-900/30">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-6">Artist Vision</h2>
+                    <p class="text-lg text-neutral-400 leading-relaxed border-l-2 border-neutral-700 pl-6 py-2">
+                        Mazyn focuses on creating music that reflects real emotions and personal experiences while building a loyal audience that connects with his stories and artistic perspective.
+                    </p>
+                    
+                    <h3 class="text-xl font-bold text-white mt-12 mb-6">Audience Profile</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="p-4 rounded-xl bg-neutral-900 border border-neutral-800">
+                            <p class="text-sm font-medium text-neutral-300">Arabic rap listeners</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-neutral-900 border border-neutral-800">
+                            <p class="text-sm font-medium text-neutral-300">Youth music audiences</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-neutral-900 border border-neutral-800">
+                            <p class="text-sm font-medium text-neutral-300">Fans of narrative music</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-neutral-900 border border-neutral-800">
+                            <p class="text-sm font-medium text-neutral-300">Streaming listeners</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-neutral-900/50 rounded-3xl p-8 border border-neutral-800/50">
+                    <h3 class="text-xl font-bold text-white mb-8">Potential Collaborations</h3>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-neutral-800 flex items-center justify-center shrink-0 mt-1">
+                                <i data-lucide="building-2" class="w-4 h-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium">Music Labels</h4>
+                                <p class="text-sm text-neutral-500 mt-1">Record deals and distribution</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-neutral-800 flex items-center justify-center shrink-0 mt-1">
+                                <i data-lucide="ticket" class="w-4 h-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium">Concert Organizers</h4>
+                                <p class="text-sm text-neutral-500 mt-1">Live performances and tours</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-neutral-800 flex items-center justify-center shrink-0 mt-1">
+                                <i data-lucide="shirt" class="w-4 h-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium">Brands & Lifestyle</h4>
+                                <p class="text-sm text-neutral-500 mt-1">Fashion partnerships and youth marketing</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 md:py-32 relative">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 tracking-tighter">Let's create something great.</h2>
+            <p class="text-lg text-neutral-400 mb-12 max-w-2xl mx-auto">
+                For music collaborations, brand partnerships, live performances, and promotional opportunities, please contact via email.
+            </p>
+
+            <form action="https://api.web3forms.com/submit" method="POST" class="text-left space-y-6 bg-neutral-900/50 p-8 md:p-12 rounded-3xl border border-neutral-800">
+                <input type="hidden" name="access_key" value="144ed727-9a69-4996-b456-f10131615fbe">
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label for="name" class="text-sm font-medium text-neutral-400">Your Name</label>
+                        <input type="text" id="name" name="name" required class="w-full bg-neutral-950 border border-neutral-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors">
+                    </div>
+                    <div class="space-y-2">
+                        <label for="email" class="text-sm font-medium text-neutral-400">Email Address</label>
+                        <input type="email" id="email" name="email" required class="w-full bg-neutral-950 border border-neutral-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors">
+                    </div>
+                </div>
+                
+                <div class="space-y-2">
+                    <label for="message" class="text-sm font-medium text-neutral-400">How can we collaborate?</label>
+                    <textarea id="message" name="message" rows="4" required class="w-full bg-neutral-950 border border-neutral-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors resize-none"></textarea>
+                </div>
+
+                <!-- Web3Forms Honeypot -->
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                <button type="submit" class="w-full bg-white text-neutral-950 font-semibold py-4 rounded-xl hover:bg-neutral-200 transition-colors flex items-center justify-center gap-2">
+                    Send Message <i data-lucide="send" class="w-4 h-4"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-neutral-800/50 py-12">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-neutral-500 text-sm">© 2026 Mazyn. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
